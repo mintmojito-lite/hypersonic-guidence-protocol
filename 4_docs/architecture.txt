@@ -1,0 +1,1 @@
+this model predicts the navigation based on PINN make sure using real data is mandatory 
